@@ -4,53 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "3d30b7fc216c8213",
+        "id": "14718b8cef65a077",
         "type": "tabs",
         "children": [
           {
-            "id": "f7e62ac824767b32",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "English/El Verboo 'Haber' en el Presente.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "El Verboo 'Haber' en el Presente"
-            }
-          },
-          {
-            "id": "563f6c6c7571ce00",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "English/Ingles.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ingles"
-            }
-          },
-          {
-            "id": "64b99729b52996fe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "English/Ingles.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ingles"
-            }
-          },
-          {
-            "id": "54f942318dc4379e",
+            "id": "4ce0d4744f4b8f71",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -63,8 +21,7 @@
               "title": "Ingles"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,34 +185,35 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "54f942318dc4379e",
+  "active": "760130cd861ba566",
   "lastOpenFiles": [
+    "English/Pronunciación de Palabras Similares al Español 6.md",
     "English/Ingles.md",
-    "English/Expresiones Coloquiales 2.md",
-    "English/Expresiones con el Tiempo 1.md",
-    "English/Algunas Diferencias Entre el Inglés Estadounidense y Británico.md",
-    "English/Expresando las Formas 'me lo', 'te lo', 'se lo'. etc.md",
-    "English/Sobrenombres.md",
-    "English/Prefijos y Sufijos.md",
-    "English/Resumén de Canciones en Inglés 1.md",
-    "English/Lectura 7.md",
-    "English/Diferencia Entre los Verbos 'Say' y 'Tell'.md",
-    "English/Aprende a Captar Palabras en Inglés 3.md",
-    "English/Expresiones Coloquiales 1.md",
-    "English/Verbos Causativos.md",
-    "English/Dialecto Afro-Americano.md",
-    "English/Uso de 'Shall'.md",
-    "English/Aprende a Captar Palabras en Inglés 2.md",
-    "English/Sustancias Tóxicas.md",
-    "English/Verbos Frasales con 'For','After'.md",
-    "English/Verbos Frasales con 'Through'.md",
+    "English/Aprende a Jugar Fútbol Americano.md",
+    "English/Aprende a Jugar Tenis.md",
+    "English/Palabras y Expresiones 22.md",
+    "English/Palabras y Expresiones 21.md",
+    "English/Palabras y Expresiones 20.md",
+    "English/Kevin Hart.md",
+    "English/La educación en EE UU.md",
+    "English/Justin Bieber.md",
+    "English/Amy Lee.md",
+    "English/Chester Bennington.md",
+    "English/Palabras y Expresiones 19.md",
+    "English/Lady Gaga.md",
+    "English/Lectura 1.md",
+    "English/Frases de Doble Sentido.md",
+    "English/Palabras y Expresiones 18.md",
+    "English/Definición de 'Drive','Punch'.md",
+    "English/Lee y Escucha Partidarios de Donal Trump.md",
+    "English/Definición de 'Will'.md",
     "English/Insertando 'For + Pronombre' En una Oración.md",
-    "English/Verbos Frasales con 'On'.md",
-    "English/Verbos Frasales con 'By'.md",
-    "English/Haz tú Mismo una Miniclase de Inglés.md",
-    "English/Expresando 'Solo' en Inglés.md",
-    "English/Verbos Frasales con 'Away'.md",
-    "English/Leyendo una Receta de Cocina.md",
+    "English/Definición de 'One','Once'.md",
+    "English/Memes en Inglés 3.md",
+    "English/Lista de Emfermedades.md",
+    "English/Have + Participio.md",
+    "English/Chris Martin.md",
+    "Pasted image 20261127222306.png",
     "English",
     "Sin título.canvas",
     "obsidian-vault/STACK-TECNOLOGICO/scripts/__pycache__/tech_expert_system.cpython-313.pyc",
