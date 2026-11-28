@@ -1,0 +1,271 @@
+{
+  "main": {
+    "id": "948216ef37bac2dc",
+    "type": "split",
+    "children": [
+      {
+        "id": "3d30b7fc216c8213",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f7e62ac824767b32",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "English/El Verboo 'Haber' en el Presente.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "El Verboo 'Haber' en el Presente"
+            }
+          },
+          {
+            "id": "563f6c6c7571ce00",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "English/Ingles.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ingles"
+            }
+          },
+          {
+            "id": "64b99729b52996fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "English/Ingles.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ingles"
+            }
+          },
+          {
+            "id": "54f942318dc4379e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "English/Ingles.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ingles"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "90139a88c585e449",
+    "type": "split",
+    "children": [
+      {
+        "id": "91904fa7924f036d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "760130cd861ba566",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "633a98ec4156ad9d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "9ef878e070f14c44",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "99fe06d5af170eac",
+    "type": "split",
+    "children": [
+      {
+        "id": "34d5676e7d4c4007",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "92b526797657075b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "1e6c47c3045c66bd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "2545b9850392827b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "74e3c55f2a9e870a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "e8ec5ee539b26f36",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "54f942318dc4379e",
+  "lastOpenFiles": [
+    "English/Ingles.md",
+    "English/Expresiones Coloquiales 2.md",
+    "English/Expresiones con el Tiempo 1.md",
+    "English/Algunas Diferencias Entre el Inglés Estadounidense y Británico.md",
+    "English/Expresando las Formas 'me lo', 'te lo', 'se lo'. etc.md",
+    "English/Sobrenombres.md",
+    "English/Prefijos y Sufijos.md",
+    "English/Resumén de Canciones en Inglés 1.md",
+    "English/Lectura 7.md",
+    "English/Diferencia Entre los Verbos 'Say' y 'Tell'.md",
+    "English/Aprende a Captar Palabras en Inglés 3.md",
+    "English/Expresiones Coloquiales 1.md",
+    "English/Verbos Causativos.md",
+    "English/Dialecto Afro-Americano.md",
+    "English/Uso de 'Shall'.md",
+    "English/Aprende a Captar Palabras en Inglés 2.md",
+    "English/Sustancias Tóxicas.md",
+    "English/Verbos Frasales con 'For','After'.md",
+    "English/Verbos Frasales con 'Through'.md",
+    "English/Insertando 'For + Pronombre' En una Oración.md",
+    "English/Verbos Frasales con 'On'.md",
+    "English/Verbos Frasales con 'By'.md",
+    "English/Haz tú Mismo una Miniclase de Inglés.md",
+    "English/Expresando 'Solo' en Inglés.md",
+    "English/Verbos Frasales con 'Away'.md",
+    "English/Leyendo una Receta de Cocina.md",
+    "English",
+    "Sin título.canvas",
+    "obsidian-vault/STACK-TECNOLOGICO/scripts/__pycache__/tech_expert_system.cpython-313.pyc",
+    "obsidian-vault/STACK-TECNOLOGICO/scripts/__pycache__/knowledge_base.cpython-313.pyc",
+    "obsidian-vault/STACK-TECNOLOGICO/scripts/tech_expert_system.py",
+    "obsidian-vault/STACK-TECNOLOGICO/scripts/knowledge_base.py",
+    "obsidian-vault/STACK-TECNOLOGICO/scripts/build_super_pdf.py",
+    "obsidian-vault/STACK-TECNOLOGICO/scripts/__pycache__",
+    "obsidian-vault/STACK-TECNOLOGICO/ética-y-legalidad-profesional",
+    "obsidian-vault/STACK-TECNOLOGICO/álgebra-lineal",
+    "obsidian-vault/STACK-TECNOLOGICO/testing"
+  ]
+}
