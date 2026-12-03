@@ -9,6 +9,10 @@ tags: [mapa-tecnologico, moc]
 
 Abre también [[grafo]] para el mapa visual y [[README]] para la convención.
 
+> 🌎 **Inglés aplicado:** el vocabulario técnico de este mapa se practica en [[INGLES-PARA-SOFTWARE-ENGINEERING]], conectado con el mapa general [[Ingles]].
+
+> 🎯 **Especialización Penetration Tester:** rama nueva con 48 guías base ([[PENETRATION-TESTER]]). Reutiliza los 24 nodos de seguridad de este mapa y añade reconocimiento, explotación, cloud, reversing y entrega de informes.
+
 ## ⭐ Núcleo imprescindible — nivel: dominar
 
 - [[DTO]]

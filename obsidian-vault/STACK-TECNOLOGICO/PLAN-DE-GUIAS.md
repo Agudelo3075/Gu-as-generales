@@ -124,3 +124,5 @@ PY
 | Guías completas | **14** (todo el núcleo ⭐) |
 | Wikilinks | ver validación (objetivo: **0 rotos**) |
 | PDF consolidado | `Stack_Tecnologico_v2.6.pdf` (edición explicativa: cada carpeta, tema y tecnología responde para qué sirve, qué hace y cómo funciona) |
+| Puente inglés ↔ SE | [[INGLES-PARA-SOFTWARE-ENGINEERING]] → [[Ingles]] (445 notas en 10 módulos) |
+| Rama Penetration Tester | [[PENETRATION-TESTER]] (48 guías base en 8 módulos, mismas 10 secciones) |

@@ -21,6 +21,8 @@ Este vault se generó desde `stack-tecnologico.md`.
 5. El PDF consolidado está en esta carpeta: `Super_Stack_Tecnologico_Ingenieria_Software.pdf` (edición explicativa: cada carpeta, tema y tecnología responde para qué sirve, qué hace y cómo funciona).
 6. **[[PLAN-DE-GUIAS]]** explica cómo convertir cada nota en una guía completa por oleadas.
    Las notas con `tipo: guia` se preservan automáticamente al regenerar el vault.
+7. **[[INGLES-PARA-SOFTWARE-ENGINEERING]]** es el puente con el vault de inglés: vocabulario técnico por área y enlaces a [[Ingles]] (10 módulos, 445 notas).
+8. **[[PENETRATION-TESTER]]** es la rama de especialización en ciberseguridad: 48 guías base en 8 módulos que enlazan (no duplican) los nodos de seguridad de aquí.
 
 ## Los 3 niveles
 

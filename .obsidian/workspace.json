@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "14718b8cef65a077",
+        "id": "af2d7a555fdec5b8",
         "type": "tabs",
         "children": [
           {
-            "id": "4ce0d4744f4b8f71",
+            "id": "35329f07820d92d5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "English/Ingles.md",
+                "file": "obsidian-vault/PENETRATION-TESTER/04-sistemas-y-redes/Linux y Windows para pentester.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ingles"
+              "title": "Linux y Windows para pentester"
             }
           }
         ]
@@ -185,45 +185,45 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "760130cd861ba566",
+  "active": "35329f07820d92d5",
   "lastOpenFiles": [
-    "English/Pronunciación de Palabras Similares al Español 6.md",
+    "obsidian-vault/PENETRATION-TESTER/04-sistemas-y-redes/INDICE - Sistemas y redes.md",
+    "obsidian-vault/PENETRATION-TESTER/04-sistemas-y-redes/ARP spoofing y MitM en laboratorio.md",
+    "obsidian-vault/PENETRATION-TESTER/00-fundamentos-y-etica/Caja negra, gris y blanca.md",
+    "English/01-Gramatica-y-estructura/Números en la vida cotidiana.md",
+    "English/01-Gramatica-y-estructura/INDICE - Gramatica y estructura.md",
     "English/Ingles.md",
-    "English/Aprende a Jugar Fútbol Americano.md",
-    "English/Aprende a Jugar Tenis.md",
-    "English/Palabras y Expresiones 22.md",
-    "English/Palabras y Expresiones 21.md",
-    "English/Palabras y Expresiones 20.md",
-    "English/Kevin Hart.md",
-    "English/La educación en EE UU.md",
-    "English/Justin Bieber.md",
-    "English/Amy Lee.md",
-    "English/Chester Bennington.md",
-    "English/Palabras y Expresiones 19.md",
-    "English/Lady Gaga.md",
-    "English/Lectura 1.md",
-    "English/Frases de Doble Sentido.md",
-    "English/Palabras y Expresiones 18.md",
-    "English/Definición de 'Drive','Punch'.md",
-    "English/Lee y Escucha Partidarios de Donal Trump.md",
-    "English/Definición de 'Will'.md",
-    "English/Insertando 'For + Pronombre' En una Oración.md",
-    "English/Definición de 'One','Once'.md",
-    "English/Memes en Inglés 3.md",
-    "English/Lista de Emfermedades.md",
-    "English/Have + Participio.md",
-    "English/Chris Martin.md",
+    "obsidian-vault/PENETRATION-TESTER/PENETRATION-TESTER.md",
+    "obsidian-vault/PENETRATION-TESTER/00-fundamentos-y-etica/Rol del Penetration Tester.md",
+    "obsidian-vault/STACK-TECNOLOGICO/seguridad/OWASP Top 10.md",
+    "obsidian-vault/STACK-TECNOLOGICO/seguridad/Principio de menor privilegio.md",
+    "obsidian-vault/PENETRATION-TESTER/04-sistemas-y-redes/Linux y Windows para pentester.md",
+    "obsidian-vault/PENETRATION-TESTER/04-sistemas-y-redes/Captura y análisis de tráfico.md",
+    "obsidian-vault/PENETRATION-TESTER/00-fundamentos-y-etica/Ética, consentimiento y reglas de compromiso.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Vectores clásicos: unquoted service paths, permisos débiles servicio-binario, service DLL hijacking, token impersonation, SeDebug, SeBackup-SeRestore, AlwaysInstallElevated, DLL hijacking, kernel expl.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/INDICE - Cobertura exhaustiva.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/IA y LLM en pentest: prompt injection y abuso.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Preparación de entrevistas técnicas.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Threat hunting e incident response para pentester.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Purple team y detección engineering.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Portafolio y write-ups sanitizados.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Certificaciones y rutas de carrera avanzadas.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/CTFs y laboratorios recomendados.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Bug bounty: plataformas y estrategia.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Propuestas, alcance y presupuesto.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Comunicación durante la prueba y aftercare.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva/Redacción de PoC y reproducibilidad.md",
+    "obsidian-vault/PENETRATION-TESTER/09-cobertura-exhaustiva",
+    "obsidian-vault/PENETRATION-TESTER/04b-sistemas-operativos-y-redes-profundo",
+    "obsidian-vault/PENETRATION-TESTER/07-entrega-y-carrera",
+    "obsidian-vault/PENETRATION-TESTER/06-binarios-y-reversing",
+    "obsidian-vault/PENETRATION-TESTER/05-cloud-containers-y-mobile/CI",
+    "obsidian-vault/PENETRATION-TESTER/05-cloud-containers-y-mobile",
+    "obsidian-vault/PENETRATION-TESTER/04-sistemas-y-redes",
+    "obsidian-vault/PENETRATION-TESTER/03-web-y-api",
+    "obsidian-vault/PENETRATION-TESTER/02-gestion-de-vulnerabilidades",
+    "obsidian-vault/PENETRATION-TESTER/01-reconocimiento",
     "Pasted image 20261127222306.png",
-    "English",
-    "Sin título.canvas",
-    "obsidian-vault/STACK-TECNOLOGICO/scripts/__pycache__/tech_expert_system.cpython-313.pyc",
-    "obsidian-vault/STACK-TECNOLOGICO/scripts/__pycache__/knowledge_base.cpython-313.pyc",
-    "obsidian-vault/STACK-TECNOLOGICO/scripts/tech_expert_system.py",
-    "obsidian-vault/STACK-TECNOLOGICO/scripts/knowledge_base.py",
-    "obsidian-vault/STACK-TECNOLOGICO/scripts/build_super_pdf.py",
-    "obsidian-vault/STACK-TECNOLOGICO/scripts/__pycache__",
-    "obsidian-vault/STACK-TECNOLOGICO/ética-y-legalidad-profesional",
-    "obsidian-vault/STACK-TECNOLOGICO/álgebra-lineal",
-    "obsidian-vault/STACK-TECNOLOGICO/testing"
+    "Sin título.canvas"
   ]
 }
